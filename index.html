@@ -1,0 +1,241 @@
+<!doctype html>
+
+<!--
+
+Name: Faaz Shaikh
+Student Number: 400595663
+Date of File Creation: Febuary 19th 2025
+File Description: The purpose of this file is to design the rock, paper, sicssors game.
+
+-->
+
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Rock, Paper, Scissors Game</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<script src="js/script.js"></script>
+
+<body id="container">
+
+    <!-- form page -->
+
+    <div id="formScreen">
+
+        <div id="frontPage">
+
+            <h1 id="header"> Welcome to the Faaz Games!</h1>
+
+            <div class="tileContainer">
+
+                <div class="tile">
+                    <p>Name</p>
+                    <input id="name" type="text">
+                    <p id="hintName"></p>
+                </div>
+
+                <div class="tile">
+                    <p>Age </p>
+                    <input id="age" type="number">
+                    <p id="hintAge"></p>
+                </div>
+
+                <div class="tile">
+                    <p>Favorite Color</p>
+                    <input id="color" type="color">
+                </div>
+
+                <div class="tile">
+                    <input id="submitButton" type="button" value="Submit" disabled>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- menu page -->
+
+    <div id="menuScreen">
+
+        <div id="frontPage">
+
+            <h1 id="gameHeader"></h1>
+
+            <div class="gameTileContainer">
+
+                <div class="tile">
+                    <p2>Before we Begin, please Click the "How To Play" Button to Understand How to Play</p2>
+                </div>
+
+                <div class="tile">
+                    <p2>If You Already Know How to Play, Please click the "Continue" Button</p2>
+                </div>
+
+                <div id="helpContiueButtons">
+
+                    <div class="tile">
+                        <input id="helpButton" type="button" value="Help">
+                    </div>
+
+                    <div class="tile">
+                        <input id="continueButton" type="button" value="Continue">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- help page -->
+
+    <div id="helpScreen">
+
+        <div id="gamePage">
+
+            <h1 id="gameHeader">How To Play</h1>
+
+            <div class="gameTileContainer">
+
+                <div class="tile">
+                    <p2>Step 1, Understanding the Mechanics: Rock Beats Scissors but loses to Paper and Scissors beats
+                        Paper but loses to Rock</p2>
+                </div>
+
+                <div class="tile">
+                    <p2>Rule 1: You are Playing Against an AI, you are Given a Choice to Pick Rock, Paper, or Scissors
+                    </p2>
+                </div>
+
+                <div class="tile">
+                    <p2>Rule 2: You're Goal is to Beat the AI with the Mechanics Listed in Step 1</p2>
+                </div>
+
+                <div class="tile">
+                    <p2>Rule 3: The Game is out of Best of 3, Which Means you Must Win Twice to Win the Game</p2>
+                </div>
+
+                <div class="tile">
+                    <input id="goBackButton" type="button" value="Go Back">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- game page -->
+
+    <div id="gameScreen">
+
+        <div id="choosePage">
+
+            <div id="gamePage">
+
+                <div class="gameTileContainer">
+
+                    <div class="gameTile">
+                        <h1 id="titleGameHeader">Please Choose</h1>
+                    </div>
+
+                    <div id="images">
+
+                        <div class="gameTile">
+                            <button id="rockButton">
+                                <img class="frontImages" src="images/rock.webp" alt="Rock">
+                            </button>
+                        </div>
+
+                        <div class="gameTile">
+                            <button id="paperButton">
+                                <img class="frontImages" src="images/paper.webp" alt="Paper">
+                            </button>
+                        </div>
+
+                        <div class="gameTile">
+                            <button id="scissorsButton">
+                                <img class="frontImages" src="images/scissors.webp" alt="Scissors">
+                            </button>
+                        </div>
+
+                    </div>
+
+                    <div class="gameTile">
+                        <h1 id="chooseScoreDisplay">0 : 0</h1>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- playerVSai page -->
+
+        <div id="playerVSai">
+
+            <div id="gamePage">
+
+                <div class="gameTileContainer">
+
+                    <div id="flexHeader">
+
+                        <div class="gameTile">
+
+                            <div id="playerTile">
+                                <h1>Your Choice!</h1>
+                            </div>
+
+                            <div id="images">
+                                <img class="frontImages" id="playerChoice" src="images/rock.webp" alt="Rock">
+                            </div>
+
+                        </div>
+
+                        <div class="vsTile">
+
+                            <h1>VS</h1>
+
+                        </div>
+
+                        <div class="gameTile">
+
+                            <div id="aiTile">
+                                <h1>Ai's Choice!</h1>
+                            </div>
+
+                            <div id="images">
+                                <img class="frontImages" id="aiRandom" src="images/paper.webp" alt="Paper">
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <h1 id="winORlose"></h1>
+
+                    <div class="gameTile">
+                        <h1 id="gameScoreDisplay">0 : 0</h1>
+                    </div>
+
+                    <div class="tile">
+                        <input id="nextRoundButton" type="button" value="Continue">
+                        <input id="playAgainButton" type="button" value="Play Again">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
